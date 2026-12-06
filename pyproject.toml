@@ -1,0 +1,17 @@
+[project]
+name = "mymarket-mcp"
+version = "0.1.0"
+description = "MCP server for searching mymarket.ge listings"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["httpx>=0.28", "mcp>=2.3"]
+
+[project.scripts]
+mymarket-mcp = "mymarket_mcp:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
