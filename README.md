@@ -20,10 +20,10 @@ uv run mymarket-mcp
 Claude Code:
 
 ```sh
-claude mcp add mymarket -- uv --directory /path/to/mymarket-mcp run mymarket-mcp
+claude mcp add -s user mymarket -- uv --directory /path/to/mymarket-mcp run --frozen --no-dev mymarket-mcp
 ```
 
 ## Notes
 
-- The API (`api.mymarket.ge`) sits behind Cloudflare. It rejects browser-like and default library user agents and some residential IPs; the server sends its own `mymarket-mcp/0.1` agent, which passes from a datacenter host.
+- The API (`api.mymarket.ge`) sits behind Cloudflare. It rejects browser-like and default library user agents (and macOS `curl`); the server sends its own `mymarket-mcp/0.1` agent, which passes.
 - Seller phone numbers come back masked; the full number needs a signed-in session and is not exposed.
